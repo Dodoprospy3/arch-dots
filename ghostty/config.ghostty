@@ -2,14 +2,22 @@
 # Reload with Ctrl+Shift+,
 
 # ── Font ──────────────────────────────────────────────
-font-family = JetBrainsMono Nerd Font
+font-family = FiraCode Nerd Font Mono
+# available fonts:
+# JetBrainsMono Nerd Font
+# FiraCode Nerd Font Mono
+# CaskaydiaCove Nerd Font Mono
+# Terminess Nerd Font
+
 # or: font-family = "IosevkaTerm Nerd Font"
 # or: font-family = "MesloLGS Nerd Font"
 font-size = 13
 # font-feature = -liga          # uncomment if you hate ligatures
 
+# test
+
 # ── Theme ─────────────────────────────────────────────
-theme = TokyoNight
+theme = Rose Pine
 
 # popular alternatives: TokyoNight, Gruvbox Dark, Nord, Rose Pine, Kanagawa
 
